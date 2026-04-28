@@ -5,10 +5,9 @@ from engine.nepali_input import NepaliInputHandler, smart_backspace
 
 
 class TextInput:
-    def __init__(self, nepali: bool = False):
-        self._nepali = nepali
+    def __init__(self):
         self._buffer = ""
-        self._handler = NepaliInputHandler() if nepali else None
+        self._handler = None
         self._active = False
         self.on_change = None   # callable(new_buffer)
         self.on_complete = None # callable()
@@ -45,13 +44,7 @@ class TextInput:
                 self.reset()
                 self._notify()
 
-            elif self._nepali and event.unicode and event.unicode.isprintable():
-                ch = self._handler.process_key(event.unicode)  # type: ignore
-                if ch:
-                    self._buffer += ch
-                    self._notify()
-
-        elif event.type == pygame.TEXTINPUT and not self._nepali:
+        elif event.type == pygame.TEXTINPUT:
             self._buffer += event.text
             self._notify()
 

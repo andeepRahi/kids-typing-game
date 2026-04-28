@@ -1,5 +1,5 @@
 """
-Typeshala — Typing Practice for Children and Adults
+Typeshala — Typing Practice for Kids
 Run: python main.py
 """
 from core.app_controller import AppController

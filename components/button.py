@@ -9,7 +9,7 @@ class Button:
         rect: pygame.Rect,
         text: str,
         color=settings.ACCENT,
-        text_color=settings.WHITE,
+        text_color=settings.PINK,
         font_size: int = 22,
         radius: int = 18,
         bold: bool = True,

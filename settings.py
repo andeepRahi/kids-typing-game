@@ -9,7 +9,7 @@ DATA_DIR = BASE_DIR / "data"
 SCREEN_W = 1100
 SCREEN_H = 700
 FPS = 60
-TITLE = "Typeshala - Type & Grow"
+TITLE = "Kids Typeshala - Type & Grow"
 
 # Colours — bright cartoon palette
 BG_DARK       = (80,  40, 220)    # used as fallback / solid fill
@@ -60,7 +60,6 @@ CHILD_BG      = (10,  20,  60)
 CHILD_ACCENT  = (0,   200, 255)
 
 # Fonts — loaded lazily after pygame.init()
-FONT_PATH_NIRMALA = "C:/Windows/Fonts/Nirmala.ttc"
 FONT_PATH_BOLD    = "C:/Windows/Fonts/arialbd.ttf"
 FONT_PATH_REGULAR = "C:/Windows/Fonts/arial.ttf"
 
@@ -84,12 +83,8 @@ TIMED_DURATION = 60   # seconds
 # Leaderboard
 LEADERBOARD_MAX = 20
 
-def get_font(size: int, bold: bool = False, nepali: bool = False) -> pygame.font.Font:
-    if nepali:
-        try:
-            return pygame.font.Font(FONT_PATH_NIRMALA, size)
-        except Exception:
-            return pygame.font.SysFont("Arial", size)
+def get_font(size: int, bold: bool = False) -> pygame.font.Font:
+      
     path = FONT_PATH_BOLD if bold else FONT_PATH_REGULAR
     try:
         return pygame.font.Font(path, size)

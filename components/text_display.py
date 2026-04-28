@@ -21,9 +21,8 @@ class TextDisplay:
         line_height_mul: float = 1.5,
     ):
         self.rect = rect
-        self._font = settings.get_font(font_size, nepali=nepali)
+        self._font = settings.get_font(font_size)
         self._lh = int(self._font.get_height() * line_height_mul)
-        self._nepali = nepali
 
     def draw(self, surface: pygame.Surface, state: TypingState) -> None:
         words = self._wrap(state.target, self.rect.width - 20)

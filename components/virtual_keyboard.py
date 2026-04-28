@@ -62,9 +62,10 @@ def _draw_key(
     label: str,
     highlighted: bool,
 ) -> None:
-    bg     = settings.ACCENT         if highlighted else settings.BG_PANEL
+    
+    bg     = settings.PINK        if highlighted else settings.BG_PANEL
     border = settings.ACCENT_LIGHT   if highlighted else (60, 60, 90)
     pygame.draw.rect(surface, bg,     rect, border_radius=6)
     pygame.draw.rect(surface, border, rect, width=1, border_radius=6)
-    lbl = font.render(label, True, settings.WHITE)
+    lbl = font.render(label, True, settings.PINK)
     surface.blit(lbl, lbl.get_rect(center=rect.center))
