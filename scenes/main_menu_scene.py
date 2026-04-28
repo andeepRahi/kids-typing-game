@@ -14,7 +14,7 @@ _MODE_OPTIONS = [
     (settings.MODE_SENTENCES,  "Sentences",  settings.SUCCESS),
     (settings.MODE_PARAGRAPHS, "Paragraphs", settings.YELLOW),
     (settings.MODE_TIMED,      "Timed 60s",  settings.PINK),
-    (settings.MODE_CUSTOM,     "Custom Text",settings.PURPLE),
+    # (settings.MODE_CUSTOM,     "Custom Text",settings.PURPLE),
 ]
 
 _TITLE_COLORS = [
@@ -37,7 +37,7 @@ class MainMenuScene(BaseScene):
         self._btn_profile    = Button(pygame.Rect(10, 14, 140, 40),
                                       "< Players", settings.BG_PANEL, font_size=16)
         self._btn_fullscreen = Button(pygame.Rect(settings.SCREEN_W - 154, 14, 140, 40),
-                                      "Fullscreen", settings.PURPLE, font_size=15)
+                                      "Fullscreen", settings.WHITE, font_size=15)
 
     def on_enter(self) -> None:
         from rewards.sound_manager import sound_manager
@@ -129,24 +129,6 @@ class MainMenuScene(BaseScene):
         profile_name = self.app.current_profile["name"] if self.app.current_profile else "?"
         pn = self._font_small.render(f"Player: {profile_name}", True, settings.WHITE)
         surface.blit(pn, pn.get_rect(centerx=cx, top=22))
-
-        # animated color-cycling title
-        title_color = _TITLE_COLORS[int(t * 1.5) % len(_TITLE_COLORS)]
-        title = self._font_title.render("Pick a Challenge!", True, title_color)
-        surface.blit(title, title.get_rect(centerx=cx, top=62))
-
-        # ── Language ──
-        self._draw_section_header(surface, "Language", 96, settings.TEAL)
-        for lang, label, color in _LANG_OPTIONS:
-            r = self._lang_rect(lang)
-            bg  = color if lang == self._lang else settings.BG_PANEL
-            txt = settings.WHITE if lang == self._lang else settings.BLACK
-            pygame.draw.rect(surface, bg, r, border_radius=10)
-            # glow border for selected
-            border_w = 3 if lang == self._lang else 2
-            pygame.draw.rect(surface, color, r, width=border_w, border_radius=10)
-            lbl = self._font_sec.render(label, True, txt)
-            surface.blit(lbl, lbl.get_rect(center=r.center))
 
         # ── Mode ──
         self._draw_section_header(surface, "Mode", 268, settings.PINK)

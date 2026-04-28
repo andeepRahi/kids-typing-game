@@ -40,11 +40,10 @@ class TimedScene(BaseScene):
         self._finished = False
         self._prev_len = 0
 
-        nepali = (language == settings.LANG_NEPALI)
         self._display = TextDisplay(
             pygame.Rect(30, 80, settings.SCREEN_W - 200, 188),
-            font_size=self._prof.font_size_target, nepali=nepali)
-        self._input = TextInput(nepali=nepali)
+            font_size=self._prof.font_size_target)
+        self._input = TextInput()
         self._input.on_change = self._on_typed
         self._meter = WPMMeter(pygame.Rect(settings.SCREEN_W - 155, 80, 140, 100))
         self._timer = TimerBar(_TIMER_RECT, duration)

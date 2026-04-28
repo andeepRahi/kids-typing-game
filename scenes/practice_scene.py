@@ -37,14 +37,12 @@ class PracticeScene(BaseScene):
         self._state  = None
         self._target = ""
         self._prev_typed_len = 0
-
-        nepali = (language == settings.LANG_NEPALI)
+         
         self._display = TextDisplay(
             pygame.Rect(30, 80, settings.SCREEN_W - 200, 228),
-            font_size=self._prof.font_size_target,
-            nepali=nepali,
+            font_size=self._prof.font_size_target
         )
-        self._input = TextInput(nepali=nepali)
+        self._input = TextInput()
         self._input.on_change = self._on_typed
         self._meter = WPMMeter(pygame.Rect(settings.SCREEN_W - 155, 80, 140, 100))
         self._vkb   = VirtualKeyboard(y=_VKB_Y)
