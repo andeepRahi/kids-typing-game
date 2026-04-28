@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "TestUser": [
+    {
+      "badge_id": "first_finish",
+      "label": "Finisher",
+      "description": "Complete your first challenge",
+      "earned_at": "2026-04-27T21:13:45.813436",
+      "wpm": 35.0,
+      "language": "english",
+      "mode": "words"
+    },
+    {
+      "badge_id": "speed_30",
+      "label": "Getting Fast",
+      "description": "Reach 30 WPM",
+      "earned_at": "2026-04-27T21:13:45.823555",
+      "wpm": 35.0,
+      "language": "english",
+      "mode": "words"
+    }
+  ],
+  "Saanvi": [
+    {
+      "badge_id": "first_finish",
+      "label": "Finisher",
+      "description": "Complete your first challenge",
+      "earned_at": "2026-04-27T21:28:02.193592",
+      "wpm": 25.013166987227084,
+      "language": "english",
+      "mode": "words"
+    },
+    {
+      "badge_id": "speed_30",
+      "label": "Getting Fast",
+      "description": "Reach 30 WPM",
+      "earned_at": "2026-04-27T21:37:36.302543",
+      "wpm": 33.582513964604374,
+      "language": "english",
+      "mode": "words"
+    },
+    {
+      "badge_id": "speed_child_20",
+      "label": "Young Typer",
+      "description": "Reach 20 WPM (children mode)",
+      "earned_at": "2026-04-27T21:37:36.313909",
+      "wpm": 33.582513964604374,
+      "language": "english",
+      "mode": "words"
+    },
+    {
+      "badge_id": "accuracy_95",
+      "label": "Sharp Shooter",
+      "description": "95%+ accuracy",
+      "earned_at": "2026-04-27T22:45:01.102974",
+      "wpm": 30.434513549889985,
+      "language": "english",
+      "mode": "words"
+    }
+  ],
+  "saanvi": [
+    {
+      "badge_id": "first_finish",
+      "label": "Finisher",
+      "description": "Complete your first challenge",
+      "earned_at": "2026-04-27T22:15:04.790293",
+      "wpm": 27.522945558121997,
+      "language": "english",
+      "mode": "words"
+    },
+    {
+      "badge_id": "speed_child_20",
+      "label": "Young Typer",
+      "description": "Reach 20 WPM (children mode)",
+      "earned_at": "2026-04-27T22:15:04.792484",
+      "wpm": 27.522945558121997,
+      "language": "english",
+      "mode": "words"
+    }
+  ]
+}

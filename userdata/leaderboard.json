@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "english_words": [
+    {
+      "name": "TestUser",
+      "wpm": 35.0,
+      "accuracy": 92.0,
+      "date": "2026-04-27",
+      "mode": "words",
+      "language": "english",
+      "difficulty": "adult"
+    },
+    {
+      "name": "Saanvi",
+      "wpm": 33.6,
+      "accuracy": 88.5,
+      "date": "2026-04-27",
+      "mode": "words",
+      "language": "english",
+      "difficulty": "children"
+    },
+    {
+      "name": "Saanvi",
+      "wpm": 25.0,
+      "accuracy": 85.7,
+      "date": "2026-04-27",
+      "mode": "words",
+      "language": "english",
+      "difficulty": "adult"
+    },
+    {
+      "name": "Saanvi",
+      "wpm": 15.8,
+      "accuracy": 79.1,
+      "date": "2026-04-27",
+      "mode": "words",
+      "language": "english",
+      "difficulty": "children"
+    }
+  ]
+}
