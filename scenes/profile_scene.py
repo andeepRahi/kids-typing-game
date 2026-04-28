@@ -28,7 +28,7 @@ class ProfileScene(BaseScene):
         self._font_small = settings.get_font(17)
         self._font_del   = settings.get_font(14, bold=True)
         self._btn_create  = Button(pygame.Rect(settings.SCREEN_W // 2 - 100, 586, 200, 52),
-                                   "Add Player", settings.ACCENT, font_size=20)
+                                   "Add Player", settings.WHITE, font_size=20)
         self._btn_select  = Button(pygame.Rect(settings.SCREEN_W // 2 - 100, 586, 200, 52),
                                    "Play!", settings.SUCCESS, font_size=22)
         self._btn_del_yes = Button(pygame.Rect(settings.SCREEN_W // 2 - 115, 430, 106, 40),
